@@ -1,0 +1,8 @@
+{
+  "brand": "One of Me",
+  "network": "one_of_me",
+  "frontMan": "name_guide",
+  "theme": "#15271F",
+  "actions": ["read_comparison", "explain_letter", "explain_spellings", "add_rule_to_statement"],
+  "peers": ["RULE_DESK", "ANZOB_AIR"]
+}

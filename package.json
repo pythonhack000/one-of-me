@@ -1,0 +1,20 @@
+{
+  "name": "one-of-me",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node --test \"sites/*/tests/*.test.mjs\"",
+    "deploy": "node scripts/build.mjs production && node scripts/deploy.mjs",
+    "e2e": "node e2e/agents.mjs",
+    "conformance": "node vendor/agentic-web/conformance/check_site.mjs http://127.0.0.1:8080/ --local-site"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1"
+  }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One of Me: why your name is spelled differently on every document</title>
+<meta name="description" content="Compare the Latin spellings of one Cyrillic name across passports, diplomas and tickets, and see which published rule made each letter.">
+<meta name="theme-color" content="#E4EDE7">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/page.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#loom">Skip to the comparison</a>
+<header class="top">
+  <a class="mark" href="#top">One of Me</a>
+  <nav aria-label="Page">
+    <a href="#ask">Ask an office</a>
+    <a href="#statement">Statement</a>
+    <a href="#rules">Spelling rules</a>
+    <a href="#assistant">Assistant</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="reading" aria-labelledby="title">
+    <div class="intro">
+      <h1 id="title">Four spellings of one name</h1>
+      <p>Passports, diplomas and tickets each follow a different rule for writing Cyrillic names in Latin letters. Type yours and see which rule made every letter, and which letter is just a mistake. Nothing you type is saved.</p>
+    </div>
+
+    <form id="original" class="original" autocomplete="off">
+      <label>Surname <input name="surname" lang="tg" spellcheck="false" maxlength="40" required></label>
+      <label>Given name <input name="given" lang="tg" spellcheck="false" maxlength="40" required></label>
+      <label>Patronymic, if any <input name="patronymic" lang="tg" spellcheck="false" maxlength="40"></label>
+      <div class="keys" role="group" aria-label="Tajik letters"></div>
+      <p id="original-note" class="note" role="status"></p>
+    </form>
+
+    <div id="loom" class="loom" tabindex="-1"></div>
+    <div class="loom-tools">
+      <button type="button" id="add-document">Add a document</button>
+      <button type="button" id="clear" class="plain">Clear the example and use my name</button>
+      <p class="legend"><span class="sample differs">J</span> differs, a published rule explains it <span class="sample unexplained">T</span> differs, no rule explains it</p>
+    </div>
+  </section>
+
+  <section id="ask" class="ask" aria-labelledby="ask-title">
+    <div>
+      <h2 id="ask-title">Will they accept it?</h2>
+      <p>Each office decides for itself. Pick the paper that does not match and ask. Your name stays on this page: the office gets the line below and nothing else.</p>
+      <label for="ask-document">Paper that does not match</label>
+      <select id="ask-document"></select>
+      <output id="card" class="card" for="ask-document"></output>
+      <p class="note">“rule 1” is one letter that a published rule explains. “absent” means neither paper has that word.</p>
+    </div>
+    <div id="desks" class="desks"></div>
+  </section>
+
+  <section id="statement" class="statement" aria-labelledby="statement-title">
+    <div class="statement-side">
+      <h2 id="statement-title">A page to hand over</h2>
+      <p>It shows the clerk the same thing you see here, with a source for every letter. Print it, sign it, and keep it with the papers.</p>
+      <button type="button" id="print">Print the statement</button>
+      <p class="note">This explains a spelling. It does not prove who you are, and an office may still ask for more.</p>
+    </div>
+    <article id="paper" class="paper" aria-label="Statement preview"></article>
+  </section>
+
+  <section id="rules" class="rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">Where the letters come from</h2>
+    <p>Seven published tables, showing only the letters they disagree on. The ICAO table, which passports follow, has no row for ҳ, қ, ҷ, ӯ or ӣ. For those letters this page first writes the name as a Russian-language paper would, ҷ as дж. That step is common usage and not a published rule, so it is named wherever it is used.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Letters by rule"><table id="rules-table"></table></div>
+  </section>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <div class="assistant-intro">
+      <h2 id="assistant-heading">Ask in your own words</h2>
+      <p>The assistant reads the comparison above, asks the offices for you and adds their rule to your statement. It is told which letters differ. It is not told your name unless you type it in the chat.</p>
+      <p class="note">Messages go to the AI provider you choose in the settings, on your own key. Everything above works without one.</p>
+      <p id="assistant-status" role="status">Connecting the assistant. If this line stays, it could not load, and the rest of the page still works.</p>
+      <p id="guard" class="guard" role="alert" hidden></p>
+    </div>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>The people on this page are invented. Offices are quoted from their own published pages and have not endorsed it. Anzob Air is a made-up airline for the demo.</p>
+  <p>Other sites can use the comparison: it is open source, and their assistants can call this one at <code>one_of_me</code>.</p>
+</footer>
+</body>
+</html>

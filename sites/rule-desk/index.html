@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Name Rule Desk: what offices publish about names that differ</title>
+<meta name="description" content="Short quotes from US Social Security and HM Passport Office pages about names spelled differently on two documents.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/page.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<main>
+  <h1>Name Rule Desk</h1>
+  <p class="lead">Two offices publish how their staff handle a name that is spelled differently on two papers. Pick a kind of difference to read the sentence that applies. This desk quotes their pages. It is not run by either office and cannot decide a case.</p>
+  <label for="difference">What differs</label>
+  <select id="difference"></select>
+  <div id="answers" aria-live="polite"></div>
+  <section class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask the desk</h2>
+    <p id="assistant-status" role="status">Connecting the assistant.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+<footer>Quotes: Social Security Administration, public domain. HM Passport Office, Open Government Licence v3.0. Read on 20 December 2026. Check the linked page before you rely on it.</footer>
+</body>
+</html>

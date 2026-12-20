@@ -1,0 +1,8 @@
+{
+  "brand": "Name Rule Desk",
+  "network": "name_rule_desk",
+  "frontMan": "rule_reader",
+  "theme": "#22304A",
+  "actions": ["read_name_rule"],
+  "peers": []
+}

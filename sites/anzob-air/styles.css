@@ -1,0 +1,21 @@
+:root { --page: #0b4f55; --ink: #f1f7f6; --quiet: #bcd6d5; --accent: #f1f7f6; --line: #3b7a7f; --tint: #16636a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.05rem/1.55 "Golos Text", "Segoe UI", sans-serif; }
+main, footer { max-width: 52rem; margin-inline: auto; padding: clamp(1.5rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem) 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 0.8rem; }
+h2 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 0.3rem; }
+p { margin: 0 0 0.8rem; max-width: 66ch; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.assistant { margin-top: 4rem; }
+#agent-app { --ns-font: "Golos Text", sans-serif; --ns-bg: var(--page); --ns-fg: var(--ink); --ns-primary: var(--accent); --ns-accent: var(--accent); --ns-border: var(--line); --ns-panelbg: var(--page); --ns-msgbg: var(--tint); --ns-muted: var(--quiet); }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 460px; margin-block: 1rem; }
+#agent-app .ns-header { flex-wrap: wrap; }
+#agent-app .ns-consent { background: var(--page); }
+.made-up { background: var(--ink); color: #0b3d42; padding: 0.7rem 1rem; max-width: none; margin-bottom: 3rem; }
+#policy { margin: 2.4rem 0 0; }
+#policy div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0.3rem 2rem; padding-block: 0.9rem; border-top: 1px solid var(--line); }
+#policy dt { font-weight: 600; }
+#policy dd { margin: 0; }
+#agent-app { --ns-bg: #f1f7f6; --ns-fg: #0b3d42; --ns-primary: #0b4f55; --ns-accent: #0b4f55; --ns-border: #a7c3c2; --ns-panelbg: #f1f7f6; --ns-msgbg: #d9e8e7; --ns-muted: #47686a; background: #f1f7f6; color: #0b3d42; padding: 1rem; }
+@media (max-width: 40rem) { #policy div { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,21 @@
+:root { --page: #fdfdfb; --ink: #1c2333; --quiet: #566074; --accent: #22304a; --line: #c9ced8; --tint: #eceff4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.05rem/1.55 "Golos Text", "Segoe UI", sans-serif; }
+main, footer { max-width: 52rem; margin-inline: auto; padding: clamp(1.5rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem) 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 0.8rem; }
+h2 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 0.3rem; }
+p { margin: 0 0 0.8rem; max-width: 66ch; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.assistant { margin-top: 4rem; }
+#agent-app { --ns-font: "Golos Text", sans-serif; --ns-bg: var(--page); --ns-fg: var(--ink); --ns-primary: var(--accent); --ns-accent: var(--accent); --ns-border: var(--line); --ns-panelbg: var(--page); --ns-msgbg: var(--tint); --ns-muted: var(--quiet); }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 460px; margin-block: 1rem; }
+#agent-app .ns-header { flex-wrap: wrap; }
+#agent-app .ns-consent { background: var(--page); }
+label { display: block; font-weight: 600; margin-top: 2rem; }
+select { font: inherit; min-height: 46px; width: 100%; max-width: 32rem; padding: 0.4rem 0.6rem; border: 1px solid var(--quiet); border-radius: 2px; background: #fff; color: inherit; }
+#answers section { margin-top: 2.6rem; }
+.headline { font-weight: 600; }
+blockquote { margin: 0 0 0.3rem; padding: 0.7rem 1rem; background: var(--tint); font-size: 1.15rem; max-width: 60ch; }
+.place { color: var(--quiet); font-size: 0.9rem; }
+footer { padding-top: 0; color: var(--quiet); font-size: 0.9rem; }

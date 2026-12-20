@@ -1,0 +1,8 @@
+{
+  "brand": "Anzob Air",
+  "network": "anzob_air",
+  "frontMan": "ticket_clerk",
+  "theme": "#0B4F55",
+  "actions": ["read_name_rule"],
+  "peers": []
+}

@@ -1,0 +1,12 @@
+{
+  "local": {
+    "ONE_OF_ME": "http://127.0.0.1:8080",
+    "RULE_DESK": "http://localhost:8091",
+    "ANZOB_AIR": "http://[::1]:8083"
+  },
+  "production": {
+    "ONE_OF_ME": "https://one-of-me.pythonhack000.workers.dev",
+    "RULE_DESK": "https://name-rule-desk.pythonhack000.workers.dev",
+    "ANZOB_AIR": "https://anzob-air.pythonhack000.workers.dev"
+  }
+}
