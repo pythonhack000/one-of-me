@@ -9,7 +9,8 @@ offices on other sites whether they accept the difference.
 people. One of Me lines the spellings up under the original letters, names the rule behind each one, and marks the letter
 that no rule explains, because that one is a real typing mistake.
 
-Entry for the Open Agentic Web Challenge.
+Entry for the Open Agentic Web Challenge. Live at https://one-of-me.pythonhack000.workers.dev, with its two partner
+sites at https://name-rule-desk.pythonhack000.workers.dev and https://anzob-air.pythonhack000.workers.dev.
 
 ## How it works
 

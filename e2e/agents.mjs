@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright-core";
 
-const SITE = "http://127.0.0.1:8080/";
+const SITE = process.env.SITE_URL || "http://127.0.0.1:8080/";
 const ROUTER = "https://api.otari.ai/**";
 
 const call = (name, args) => ({ role: "assistant", content: null, tool_calls: [{ id: `call_${name}`, type: "function", function: { name, arguments: JSON.stringify(args) } }] });
