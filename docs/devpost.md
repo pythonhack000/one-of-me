@@ -27,6 +27,14 @@ Models are bad at comparing strings and good at sounding sure, so plain code doe
 The assistant never receives it from the page, and if a name does end up in a request to another site, the page stops the
 request before the consent card. What an office receives is a line such as "surname rule 1, given rule 1".
 
+## How it follows the Open Agentic Web spec
+
+The network is written in `one_of_me.hocon`, built to `one_of_me.network.json` and listed in `agent-manifest.json` and
+`/.well-known/oneofme.json`. It runs in the browser on the reference runtime, vendored unchanged, with the visitor's own key;
+Otari is the default router. Partner calls go through each site's action bridge in a hidden iframe, and a consent card opens
+before the page contacts another origin. `add_rule_to_statement` is marked irreversible, so the page asks before it runs.
+The conformance script (`check_site.mjs`) returns PASS for Stage 1 against the live site.
+
 ## What was hard
 
 The ICAO table, which passports use, has no row for ҳ, қ, ҷ, ӯ or ӣ. I looked for an official Tajik passport rule and did not
