@@ -80,7 +80,8 @@ summary { cursor: pointer; padding-block: 0.35rem; color: var(--quiet); }
 .loom .letter { position: absolute; left: 0; font: 600 1.25rem/1.1 var(--name); }
 .loom-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-top: 1rem; }
 .legend { margin-left: auto; font-size: 0.9rem; color: var(--quiet); }
-.sample { font-weight: 600; margin-left: 0.9rem; }
+.legend .key + .key { margin-left: 0.9rem; }
+.sample { font-weight: 600; margin-right: 0.25rem; }
 
 .ask { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 2rem 4rem; padding-block: 1rem 5rem; }
 .ask > div:first-child > * + * { margin-top: 0.9rem; }
@@ -104,7 +105,7 @@ summary { cursor: pointer; padding-block: 0.35rem; color: var(--quiet); }
 .statement { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 2rem 4rem; padding-block: 1rem 5rem; }
 .statement-side { order: 2; }
 .statement-side > * + * { margin-top: 0.9rem; }
-.paper { background: #fff; padding: clamp(1.2rem, 4vw, 3rem); font-size: 0.92rem; overflow-wrap: anywhere; box-shadow: 0 1px 0 var(--line); }
+.paper { background: #fff; padding: clamp(1.2rem, 4vw, 3rem); font-size: 0.92rem; overflow-wrap: break-word; box-shadow: 0 1px 0 var(--line); }
 .paper h3 { font: 600 1.5rem/1.2 var(--name); margin-bottom: 0.8rem; }
 .paper h4 { font-size: 1rem; margin-top: 1.4rem; }
 .paper table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
@@ -116,7 +117,7 @@ summary { cursor: pointer; padding-block: 0.35rem; color: var(--quiet); }
 .paper small { color: var(--quiet); font: 400 0.82rem var(--text); }
 .paper thead th:first-child { width: 6.5rem; }
 .paper ul { padding-left: 1.1rem; margin: 0.4rem 0 0; }
-.paper .source { color: var(--quiet); font-size: 0.82rem; }
+.paper .source { color: var(--quiet); font-size: 0.82rem; overflow-wrap: anywhere; }
 .sign { display: flex; gap: 3rem; margin-top: 3rem; }
 .sign span { border-top: 1px solid var(--ink); padding-top: 0.3rem; flex: 1; }
 
@@ -194,14 +195,13 @@ footer p + p { margin-top: 0.4rem; }
   .cell i { display: block; font: 500 1.05rem/1.2 var(--name); color: var(--quiet); }
   .gap { flex-basis: 100%; }
   .legend { margin-left: 0; }
-  .sample:first-child { margin-left: 0; }
   .assistant-panels { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 34rem) {
   .top { align-items: start; flex-direction: column; gap: 0; }
   .original { grid-template-columns: minmax(0, 1fr); }
-  .legend { display: grid; gap: 0.5rem; }
-  .legend .sample { justify-self: start; margin: 0; }
+  .legend .key { display: block; margin: 0.3rem 0 0; }
+  .legend .key + .key { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
